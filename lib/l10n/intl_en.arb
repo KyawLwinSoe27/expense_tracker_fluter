@@ -1,0 +1,10 @@
+{
+  "appTitle": "Expense Tracker",
+  "greeting": "Hello {name}!",
+  "@greeting": {
+    "description": "Greeting with user name",
+    "placeholders": {
+      "name": {}
+    }
+  }
+}
