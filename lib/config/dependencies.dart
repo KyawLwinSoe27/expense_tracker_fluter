@@ -1,6 +1,5 @@
 import 'package:dio/dio.dart';
 import 'package:expense_tracker/data/repositories/user/user_repository.dart';
-import 'package:expense_tracker/data/repositories/user/user_repository_local.dart';
 import 'package:expense_tracker/data/repositories/user/user_repository_remote.dart';
 import 'package:expense_tracker/data/services/local/dao/user_dao.dart';
 import 'package:expense_tracker/data/services/local/database_helper.dart';
